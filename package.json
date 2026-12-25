@@ -43,7 +43,7 @@
     "certify": "scripts/certify-release.sh"
   },
   "devDependencies": {
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "license": "MIT"
 }
